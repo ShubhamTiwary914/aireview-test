@@ -21,7 +21,7 @@ jobs:
         with:
           review-command: run
         env:
-          LLM__PROVIDER: "OPENAI"
+          LLM__PROVIDER: "CLAUDE"
           LLM__META__MODEL: "qwen3.5:cloud"
           LLM__META__MAX_TOKENS: "15000"
           LLM__META__TEMPERATURE: "0.3"
